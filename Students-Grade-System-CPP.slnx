@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Students-Grade-System-CPP/Students-Grade-System-CPP.vcxproj" />
+</Solution>
